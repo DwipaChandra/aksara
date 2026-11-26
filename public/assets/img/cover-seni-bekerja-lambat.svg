@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Seni Bekerja Lambat</title>
+  <rect width="360" height="540" fill="#e8dfcb"/>
+  <circle cx="180" cy="195" r="94" fill="none" stroke="#7b4d38" stroke-width="2"/>
+  <circle cx="180" cy="195" r="76" fill="none" stroke="#7b4d38" stroke-width="1"/>
+  <path d="M180 117v78l52 29" fill="none" stroke="#7b4d38" stroke-width="5" stroke-linecap="round"/>
+  <path d="M180 101v13m0 162v13m94-94h-13m-162 0H66" stroke="#7b4d38" stroke-width="3"/>
+  <path d="M66 329c44-42 88-42 132 0s65 44 96 11" fill="none" stroke="#52756a" stroke-width="6"/>
+  <text x="42" y="405" fill="#273a34" font-family="Georgia,serif" font-size="38" font-weight="700">Seni Bekerja</text>
+  <text x="42" y="450" fill="#273a34" font-family="Georgia,serif" font-size="38" font-weight="700">Lambat</text>
+  <text x="44" y="494" fill="#7b4d38" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">RITME • FOKUS • KETEKUNAN</text>
+</svg>

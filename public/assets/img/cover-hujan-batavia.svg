@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Hujan di Pinggir Batavia</title>
+  <rect width="360" height="540" fill="#26394a"/>
+  <path d="M0 280 66 202l34 42 49-103 58 92 41-53 112 112v248H0Z" fill="#354f60"/>
+  <path d="M0 351h360M28 0l-18 90m78-64L68 130m87-102-18 113m103-86-20 103m99-84-17 97" stroke="#9fb9c5" stroke-width="3" opacity=".65"/>
+  <path d="M101 366c0-40 32-72 72-72s72 32 72 72" fill="#d19a63"/>
+  <path d="M115 368v96m116-96v96" stroke="#d19a63" stroke-width="5"/>
+  <text x="38" y="432" fill="#f3e9d6" font-family="Georgia,serif" font-size="35" font-weight="700">Hujan di</text>
+  <text x="38" y="474" fill="#f3e9d6" font-family="Georgia,serif" font-size="35" font-weight="700">Pinggir Batavia</text>
+  <text x="40" y="512" fill="#b8c9ca" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">CERITA TENTANG PERTEMUAN</text>
+</svg>

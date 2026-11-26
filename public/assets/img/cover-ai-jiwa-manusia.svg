@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Kecerdasan Buatan dan Jiwa Manusia</title>
+  <rect width="360" height="540" fill="#18243c"/>
+  <circle cx="180" cy="205" r="112" fill="none" stroke="#5ed6cc" stroke-width="2"/>
+  <circle cx="180" cy="205" r="74" fill="none" stroke="#f0b35a" stroke-width="2"/>
+  <path d="M180 92v226M67 205h226M100 125l160 160m0-160L100 285" stroke="#7187a8" stroke-width="1"/>
+  <circle cx="180" cy="205" r="25" fill="#f0b35a"/>
+  <path d="M48 353h264" stroke="#5ed6cc" stroke-width="3"/>
+  <text x="42" y="401" fill="#fff" font-family="Georgia,serif" font-size="28" font-weight="700">Kecerdasan</text>
+  <text x="42" y="437" fill="#fff" font-family="Georgia,serif" font-size="28" font-weight="700">Buatan &amp; Jiwa</text>
+  <text x="44" y="481" fill="#9cabc3" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">MANUSIA DI ERA ALGORITMA</text>
+</svg>

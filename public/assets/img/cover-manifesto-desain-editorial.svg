@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Manifesto Desain Editorial Modern</title>
+  <rect width="360" height="540" fill="#f2eee4"/>
+  <rect x="24" y="24" width="312" height="492" fill="none" stroke="#1d2423" stroke-width="2"/>
+  <path d="M48 72h264M48 82h182" stroke="#a34e2e" stroke-width="3"/>
+  <text x="48" y="184" fill="#1d2423" font-family="Georgia,serif" font-size="42" font-weight="700">Ruang</text>
+  <text x="48" y="232" fill="#1d2423" font-family="Georgia,serif" font-size="42" font-weight="700">untuk</text>
+  <text x="48" y="280" fill="#1d2423" font-family="Georgia,serif" font-size="42" font-weight="700">membaca.</text>
+  <path d="M48 318h264" stroke="#1d2423" stroke-width="1"/>
+  <text x="48" y="352" fill="#5d625d" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">MANIFESTO DESAIN</text>
+  <text x="48" y="374" fill="#5d625d" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">EDITORIAL MODERN</text>
+  <circle cx="290" cy="442" r="28" fill="#a34e2e"/>
+  <text x="48" y="468" fill="#1d2423" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">AKSARA • EDISI KURATOR</text>
+</svg>

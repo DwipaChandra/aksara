@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Jaringan yang Tak Pernah Tidur</title>
+  <rect width="360" height="540" fill="#101a2c"/>
+  <g stroke="#3c8190" stroke-width="2" opacity=".8">
+    <path d="m46 128 94 48 82-72 90 63M46 128l35 127 59-79 60 125 22-200 90 190M81 255l119 46 92-81M140 176l-8 177 68-52 92 96"/>
+  </g>
+  <g fill="#efb666"><circle cx="46" cy="128" r="7"/><circle cx="140" cy="176" r="7"/><circle cx="222" cy="104" r="7"/><circle cx="312" cy="167" r="7"/><circle cx="81" cy="255" r="7"/><circle cx="200" cy="301" r="7"/><circle cx="292" cy="220" r="7"/><circle cx="132" cy="353" r="7"/><circle cx="292" cy="397" r="7"/></g>
+  <text x="38" y="438" fill="#f5f1e8" font-family="Georgia,serif" font-size="31" font-weight="700">Jaringan yang</text>
+  <text x="38" y="477" fill="#f5f1e8" font-family="Georgia,serif" font-size="31" font-weight="700">Tak Pernah Tidur</text>
+  <text x="40" y="513" fill="#79c2c5" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">DATA • KUASA • PRIVASI</text>
+</svg>

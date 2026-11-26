@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Antologi Cerpen Aksara Volume I</title>
+  <rect width="360" height="540" fill="#f1b24a"/>
+  <circle cx="267" cy="130" r="78" fill="#dc5f52"/>
+  <circle cx="83" cy="229" r="51" fill="#f4d8b4"/>
+  <path d="M0 335c80-65 156-64 227-9s94 59 133 25v189H0Z" fill="#223f49"/>
+  <path d="M0 397c67-36 129-31 188 7s112 44 172 6v130H0Z" fill="#2e6b68"/>
+  <text x="38" y="76" fill="#223f49" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="4">KUMPULAN CERITA</text>
+  <text x="38" y="302" fill="#fff7e8" font-family="Georgia,serif" font-size="38" font-weight="700">Antologi</text>
+  <text x="38" y="345" fill="#fff7e8" font-family="Georgia,serif" font-size="38" font-weight="700">Cerpen</text>
+  <text x="40" y="451" fill="#f1b24a" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">AKSARA • VOLUME I</text>
+</svg>

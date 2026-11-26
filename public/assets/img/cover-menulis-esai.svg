@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" role="img" aria-labelledby="title">
+  <title id="title">Menulis Esai yang Bernyawa</title>
+  <rect width="360" height="540" fill="#173c36"/>
+  <path d="M0 360 360 190v350H0Z" fill="#24564b"/>
+  <path d="M52 74h92M52 88h138" stroke="#d9bd83" stroke-width="2"/>
+  <path d="M256 98c-54 34-91 90-107 166 62-37 102-88 107-166Z" fill="none" stroke="#d9bd83" stroke-width="3"/>
+  <path d="M149 278c31-57 65-101 107-153" fill="none" stroke="#d9bd83" stroke-width="2"/>
+  <text x="48" y="340" fill="#fff8e9" font-family="Georgia,serif" font-size="38" font-weight="700">Menulis</text>
+  <text x="48" y="384" fill="#fff8e9" font-family="Georgia,serif" font-size="38" font-weight="700">Esai yang</text>
+  <text x="48" y="428" fill="#e5c989" font-family="Georgia,serif" font-size="38" font-weight="700">Bernyawa</text>
+  <text x="50" y="485" fill="#d8e3d4" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">AKSARA • CATATAN MENULIS</text>
+</svg>
